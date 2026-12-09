@@ -22,3 +22,4 @@ Replace these examples with your own features:
 - [ ] 2. **Feature two** - description
 - [x] 4. **change h1 text to Life Looks Better in Focus.** - Set the home page hero h1 to "Life Looks Better in Focus."
 - [x] 5. **change h1 to See Beyond the Ordinaries.** - Set the home page hero h1 to "See Beyond the Ordinaries."
+- [ ] 6. **change subtext to Discover exceptional eye care and stylish eyewear designed around your every lifestyle.** - Set the home hero subtext to "Discover exceptional eye care and stylish eyewear designed around your every lifestyle."
