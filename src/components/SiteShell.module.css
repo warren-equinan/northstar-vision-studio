@@ -1,0 +1,9 @@
+.header { background:#fff; border-bottom:1px solid var(--line); }
+.headerInner { display:flex; align-items:center; justify-content:space-between; gap:24px; padding-block:20px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:1.08rem; display:flex; align-items:center; gap:9px; }
+.mark { display:grid; place-items:center; color:white; background:var(--teal); width:32px; height:32px; border-radius:50%; }
+.nav { display:flex; gap:20px; flex-wrap:wrap; font-size:.92rem; }
+.footer { background:#173b3b; color:#f4faf7; padding:35px 0; }
+.footerInner { display:flex; align-items:start; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+.footer p { font-size:.88rem; margin:7px 0 0; color:#d0e1dc; }
+@media(max-width:650px) { .headerInner { align-items:start; flex-direction:column; gap:12px; } .nav { gap:14px; } }

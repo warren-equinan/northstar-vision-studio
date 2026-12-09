@@ -1,0 +1,6 @@
+.form { max-width:650px; background:white; border:1px solid var(--line); border-radius:14px; padding:24px; }
+.field { display:grid; gap:7px; margin-bottom:18px; }
+.field label { font-weight:bold; }
+.field input,.field textarea { width:100%; border:1px solid #9db4ad; border-radius:7px; padding:10px 12px; background:white; color:var(--ink); }
+.error { color:#a52b2b; font-size:.88rem; }
+.success { margin:18px 0 0; color:var(--teal); }

@@ -1,0 +1,8 @@
+.hero { background:linear-gradient(125deg,#e6f0e7,#f7f3e7); padding:76px 0; }
+.heroInner { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:45px; }
+.art { min-height:290px; border-radius:26px; background:#184c4a; display:grid; place-items:center; position:relative; overflow:hidden; }
+.art span { position:absolute; border:1px solid #81b4a4; border-radius:50%; width:240px; height:240px; transform:translate(-50px,-30px); }
+.art span:nth-child(2) { transform:translate(50px,30px); }
+.art span:nth-child(3) { width:330px; height:330px; transform:none; opacity:.5; }
+.art div { z-index:1; color:#eaf7ec; font-size:2.3rem; letter-spacing:.08em; font-weight:800; line-height:1.1; }
+@media(max-width:720px) { .hero { padding:48px 0; } .heroInner { grid-template-columns:1fr; gap:28px; } .art { min-height:220px; } }
