@@ -9,6 +9,8 @@ export const site = {
   ],
 } as const;
 
+export const heroSubtext = 'Personalized eye care. Effortless eyewear. A better experience';
+
 export type Service = {
   slug: string; name: string; category: string; summary: string;
   description: string; duration: string;
