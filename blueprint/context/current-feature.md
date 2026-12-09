@@ -1,6 +1,6 @@
 # Feature: change subtext to Discover exceptional eye care and stylish eyewear designed around your every lifestyle.
 
-**From build-plan:** feature 6
+**From build-plan:** feature 7
 **Build attempt:** 1
 **Status:** verified
 **Branch:** `feature/change-subtext-to-discover-exceptional-eye-care-and-stylish-eyewear-designed-around-your-every-lifestyle`
@@ -58,8 +58,8 @@ Repository inspection found no other reference to the old line in `src/` or `tes
 - Next.js here has breaking changes: AGENTS.md requires reading the relevant guide in `node_modules/next/dist/docs/` before code changes. This change is a plain string constant and touches no Next.js API; check the guide once `node_modules` exists.
 - Keep the string exact, with the trailing period and "every" before "lifestyle". Do not normalize.
 - Other teams may edit `site.tagline` in the same file; keep the diff to the `heroSubtext` line to avoid merge conflicts.
-- Build-plan: `blueprint/build-plan.md` does not list this feature. ID 6 is the next unused ID (highest build-plan ID is 5; archived IDs are 1, 3, 4, 5). Proposed line, to be added only after developer approval through Blueprint's flow: `- [ ] 6. **change subtext to Discover exceptional eye care and stylish eyewear designed around your every lifestyle.** - Set the home hero subtext to "Discover exceptional eye care and stylish eyewear designed around your every lifestyle."` This spec does not edit `blueprint/build-plan.md`.
-- Planned archive path `blueprint/history/features/06-change-subtext-to-discover-exceptional-eye-care-and-stylish-eyewear-designed-around-your-every-lifestyle.md` does not exist; the branch is the current, pristine pre-created worktree branch.
+- Build-plan: `blueprint/build-plan.md` does not list this feature. ID 7 is the next unused ID (highest build-plan ID is 6; archived IDs are 1, 3, 4, 5). Proposed line, to be added only after developer approval through Blueprint's flow: `- [ ] 7. **change subtext to Discover exceptional eye care and stylish eyewear designed around your every lifestyle.** - Set the home hero subtext to "Discover exceptional eye care and stylish eyewear designed around your every lifestyle."` This spec does not edit `blueprint/build-plan.md`.
+- Planned archive path `blueprint/history/features/07-change-subtext-to-discover-exceptional-eye-care-and-stylish-eyewear-designed-around-your-every-lifestyle.md` does not exist; the branch is the current, pristine pre-created worktree branch.
 
 ## Acceptance criteria
 
