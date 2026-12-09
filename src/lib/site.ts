@@ -1,6 +1,6 @@
 export const site = {
   name: 'Northstar Vision Studio',
-  tagline: 'See more of what matters.',
+  tagline: 'See Beyond the Ordinary.',
   description: 'A fictional eye-care studio for a software development sandbox.',
   navigation: [
     { label: 'Home', href: '/' }, { label: 'Services', href: '/services' },
