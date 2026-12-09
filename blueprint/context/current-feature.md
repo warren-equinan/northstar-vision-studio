@@ -1,57 +1,8 @@
-# Feature: change h1 text to Life Looks Better in Focus.
+# Current Feature
 
-**From build-plan:** feature 4
-**Build attempt:** 1
-**Branch:** feature/change-h1-text-to-life-looks-better-in-focus
+> **Generated file.** Holds the one feature or fix being built in this checkout. Run
+> `/feature <number-or-name>` to spec a build-plan feature, or `/fix "<bug>"` for
+> an ad-hoc fix. Build one thing at a time in this checkout; `/complete` archives
+> it under `blueprint/history/` and resets this file.
 
-## Goal
-
-The home page hero `<h1>` reads "Life Looks Better in Focus." instead of "See Beyond the Ordinary."
-
-## In scope
-
-- Change `site.tagline` in `src/lib/site.ts` to `'Life Looks Better in Focus.'` (exact capitalization and trailing period, matching the precedent of feature 1). `src/app/page.tsx` renders it as `<h1>{site.tagline}</h1>`; the only other consumer is the existing assertion in `tests/site.test.ts`.
-- Update the one existing test in `tests/site.test.ts` that pins the tagline so it asserts the new text.
-
-## Out of scope
-
-- The other page h1s (services, about, contact, locations, 404). "The h1" is read as the home page hero h1.
-- The `heroSubtext` paragraph under the h1, the eyebrow, the decorative "FOCUS ON YOU." art, `site.description`, metadata, layout, styling, and any CMS.
-- Edits to archived specs under `blueprint/history/` (immutable records that still mention the old text).
-
-## Build loop
-
-`workflow.stepReview` is `feature`: review the spec before building. `workflow.checkpointCommits` is `disabled`, so there are no per-step commits. `/complete` makes the final feature commit.
-
-## Build steps
-
-- [ ] 1. RED: in `tests/site.test.ts`, change the existing `home tagline is the hero heading text` assertion to expect `'Life Looks Better in Focus.'`. Run `npm test`.
-  Done when: that test fails against the current value 'See Beyond the Ordinary.'.
-- [ ] 2. GREEN: set `tagline: 'Life Looks Better in Focus.'` in `src/lib/site.ts`.
-  Done when: `npm test` passes and `npm run verify` passes (lint, typecheck, test, build).
-
-## Files / areas
-
-- `src/lib/site.ts` (the `tagline` value)
-- `tests/site.test.ts` (one assertion updated)
-- Read-only reference: `src/app/page.tsx` (renders the h1; unchanged)
-- `blueprint/build-plan.md` (new item 4, added for this feature)
-
-## Data / contracts
-
-- `site.tagline` is a `string` in an `as const` object; its literal type becomes `'Life Looks Better in Focus.'`. No other consumer exists.
-- No routes, storage, or API contracts change.
-
-## Testing
-
-- Logic: the `node:test` assertion on `site.tagline` (`npm test`), RED then GREEN as above.
-- Gate: `npm run verify`.
-- This worktree has no `node_modules` yet, so lint, typecheck and build cannot run until dependencies are installed (ESSPI's preview setup does this). Verify was not run while planning.
-- No browser tests command exists. A visual check of the home h1 is optional and manual.
-
-## Notes for the AI
-
-- Keep the capitals and trailing period exactly: "Life Looks Better in Focus."
-- Do not touch other pages' headings or the hero subtext.
-- Read `node_modules/next/dist/docs/` before any Next.js code. Not expected to apply, because this is a string change.
-- This feature was not in the build plan. Item 4 was appended (IDs 1 and 3 are already archived; 2 is still a placeholder) and needs developer approval with the plan.
+_Nothing in progress. Run `/feature` or `/fix` to start._
