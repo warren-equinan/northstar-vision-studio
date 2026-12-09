@@ -18,5 +18,5 @@ Start with your first real slice of functionality.
 
 Replace these examples with your own features:
 
-- [ ] 1. **change h1 to See Beyond the Ordinary.** - Set the home page hero h1 to "See Beyond the Ordinary."
+- [x] 1. **change h1 to See Beyond the Ordinary.** - Set the home page hero h1 to "See Beyond the Ordinary."
 - [ ] 2. **Feature two** - description
