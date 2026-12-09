@@ -2,6 +2,7 @@
 
 **From build-plan:** feature 6
 **Build attempt:** 1
+**Status:** verified
 **Branch:** `feature/change-subtext-to-discover-exceptional-eye-care-and-stylish-eyewear-designed-around-your-every-lifestyle`
 
 ## Goal
