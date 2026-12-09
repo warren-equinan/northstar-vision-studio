@@ -1,6 +1,6 @@
 export const site = {
   name: 'Northstar Vision Studio',
-  tagline: 'Life Looks Better in Focus.',
+  tagline: 'See Beyond the Ordinaries.',
   description: 'A fictional eye-care studio for a software development sandbox.',
   navigation: [
     { label: 'Home', href: '/' }, { label: 'Services', href: '/services' },
