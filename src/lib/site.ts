@@ -9,7 +9,7 @@ export const site = {
   ],
 } as const;
 
-export const heroSubtext = 'Discover exceptional eye care and stylish eyewear designed around your lifestyle.';
+export const heroSubtext = 'Discover exceptional eye care and stylish eyewear designed around your every lifestyle.';
 
 export type Service = {
   slug: string; name: string; category: string; summary: string;
