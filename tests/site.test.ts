@@ -7,5 +7,5 @@ test('service slugs are unique and routable',()=>{
 });
 test('unknown service returns undefined',()=>assert.equal(findService('unknown'),undefined));
 test('location identifiers are unique',()=>assert.equal(new Set(locations.map(l=>l.id)).size,locations.length));
-test('home tagline is the hero heading text',()=>assert.equal(site.tagline,'See Beyond the everybody ordinaries.'));
+test('home tagline is the hero heading text',()=>assert.equal(site.tagline,'A Clearer Vision. A Better You.'));
 test('main navigation contains the five starter routes',()=>assert.deepEqual(site.navigation.map(n=>n.href),['/','/services','/locations','/about','/contact']));
