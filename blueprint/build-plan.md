@@ -26,3 +26,4 @@ Replace these examples with your own features:
 - [x] 7. **change subtext to Discover exceptional eye care and stylish eyewear designed around your every lifestyle.** - Set the home hero subtext to "Discover exceptional eye care and stylish eyewear designed around your every lifestyle."
 - [x] 8. **change the h1 to this A Clearer Vision. A Better You.** - Set the home page hero h1 to "A Clearer Vision. A Better You."
 - [x] 9. **change the h1 to See Differently. Live Beautifully.** - Replace the home page hero `<h1>` text with the new brand message "See Differently. Live Beautifully."
+- [x] 10. **change the subtext to Discover expert eye care and timeless eyewear that brings comfort, confidence, and style to every moment.** - Replace the supporting line under the home page hero `<h1>` with the new brand message
